@@ -1,4 +1,15 @@
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><title>WoW Companion</title>
-<style>body{background:#1A1A2E;color:#F0E6D3;font-family:system-ui;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}h1{color:#FFD100}</style>
-</head><body><div style="text-align:center"><h1>Redirecting to WoW Companion...</h1><p style="color:#A09080">If the app didn't open, return to it manually.</p></div></body></html>
+<style>body{background:#1A1A2E;color:#F0E6D3;font-family:system-ui;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}h1{color:#FFD100}a{color:#FFD100}</style>
+</head><body>
+<div style="text-align:center">
+<h1>Redirecting to WoW Companion...</h1>
+<p style="color:#A09080">If the app didn't open, <a id="link" href="#">tap here</a>.</p>
+</div>
+<script>
+var q = window.location.search;
+var u = 'wowcompanion://oauth/callback' + q;
+document.getElementById('link').href = u;
+window.location.replace(u);
+</script>
+</body></html>
