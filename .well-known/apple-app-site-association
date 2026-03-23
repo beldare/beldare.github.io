@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appID": "T25V7LD85Q.com.bel.WoWCompanion",
+        "paths": ["/callback"]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "T25V7LD85Q.com.bel.WoWCompanion"
+    ]
+  }
+}
